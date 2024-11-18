@@ -18,18 +18,6 @@ const projects = ref<Project[]>([
     type: 'Landing Page',
     url: 'https://notalink.id',
   },
-  {
-    imageUrl: '/images/porto/siperlu.png',
-    name: 'Sistem Pemantauan Perilaku - OJK',
-    type: 'Admin Site',
-    url: 'https://siperlu.ojk.go.id',
-  },
-  {
-    imageUrl: '/images/porto/simbg.png',
-    name: 'Sistem Informasi Manajemen Bangunan Gedung - PUPR',
-    type: 'Landing Page +  Admin Site',
-    url: 'http://simbg.dayagagas.id',
-  },
 ])
 </script>
 
