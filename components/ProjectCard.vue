@@ -12,8 +12,8 @@ defineProps<{ data: Project }>()
     <NuxtImg
       :src="data.imageUrl"
       :alt="data.name"
-      height="300"
-      class="rounded border dark:border-zinc-800"
+      height="439"
+      class="rounded border dark:border-zinc-800 object-cover"
     />
     <div class="space-y-1">
       <div
