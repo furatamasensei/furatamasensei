@@ -1,21 +1,27 @@
 <script setup lang="ts">
 const projects = ref<Project[]>([
   {
-    imageUrl: '/images/porto/altuzs.png',
+    imageUrl: '/images/porto/kasway.jpg',
+    name: 'Kasway Decentralized POS',
+    type: 'Web3 / Full Stack',
+    url: 'https://kasway.xyz',
+  },
+  {
+    imageUrl: '/images/porto/altuzs.jpg',
     name: 'Altuzs Property Investment',
-    type: 'Landing Page',
+    type: 'Web2 / Landing / Admin',
     url: 'https://altuzs.id',
   },
   {
-    imageUrl: '/images/porto/qazwa.png',
+    imageUrl: '/images/porto/qazwa.jpg',
     name: 'Qazwa P2P Lending Syariah',
-    type: 'Landing Page',
+    type: 'Web2 / Landing / Admin',
     url: 'https://qazwa.id',
   },
   {
-    imageUrl: '/images/porto/notalink.png',
+    imageUrl: '/images/porto/notalink.jpg',
     name: 'Notalink',
-    type: 'Landing Page',
+    type: 'Web2 / Landing',
     url: 'https://notalink.id',
   },
 ])

@@ -13,7 +13,7 @@ defineProps<{ data: Project }>()
       :src="data.imageUrl"
       :alt="data.name"
       height="300"
-      class="rounded"
+      class="rounded border dark:border-zinc-800"
     />
     <div class="space-y-1">
       <div
