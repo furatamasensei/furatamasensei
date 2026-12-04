@@ -1,75 +1,78 @@
-# Nuxt 3 Minimal Starter
+<div align="center">
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:3f3f46&height=180&section=header&text=Donny%20Pratama&fontColor=ffffff&fontSize=56&animation=fadeIn&fontAlignY=38" alt="Donny Pratama" />
 
-## Setup
+<a href="https://github.com/furatamasensei">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=A5B0B6&center=true&vCenter=true&width=600&lines=Design.+Plan.+Develop.;Crafting+flawless+websites;Web3+%26+smart+contracts;Driving+brands+to+success" alt="Design. Plan. Develop." />
+</a>
 
-Make sure to install the dependencies:
+<br/>
 
-```bash
-# npm
-npm install
+<img src="https://komarev.com/ghpvc/?username=furatamasensei&style=flat-square&color=3f3f46&label=profile+views" alt="profile views" />
 
-# pnpm
-pnpm install
+</div>
 
-# yarn
-yarn install
+---
 
-# bun
-bun install
-```
+### ⚡ Capabilities
 
-## Development Server
+| | |
+|---|---|
+| 🌐 **Web Development** | Fast, responsive and scalable web apps with Nuxt and Vue. |
+| 🛡️ **Cyber Security** | Apps built secure and protected from potential threats. |
+| ⛓️ **Blockchain Development** | Secure, decentralized apps with Rust, Move and Solidity. |
+| 📜 **Smart Contracts** | Ethereum, Solana, Sui, you name it! |
 
-Start the development server on `http://localhost:3000`:
+### 🧰 Tech Stack
 
-```bash
-# npm
-npm run dev
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,nodejs,rust,solidity,flutter,dart,cloudflare,vercel,git,linux&perline=7" alt="tech stack" />
+</p>
 
-# pnpm
-pnpm run dev
+### 🚀 Recent Works
 
-# yarn
-yarn dev
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://kasway.xyz"><img src="assets/kasway.jpg" alt="Kasway" /></a>
+      <br/><b>Kasway Decentralized POS</b><br/><sub>Web3 · Full Stack</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://altuzs.id"><img src="assets/altuzs.jpg" alt="Altuzs" /></a>
+      <br/><b>Altuzs Property Investment</b><br/><sub>Web2 · Landing · Admin</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://qazwa.id"><img src="assets/qazwa.jpg" alt="Qazwa" /></a>
+      <br/><b>Qazwa P2P Lending Syariah</b><br/><sub>Web2 · Landing · Admin</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://notalink.id"><img src="assets/notalink.jpg" alt="Notalink" /></a>
+      <br/><b>Notalink</b><br/><sub>Web2 · Landing</sub>
+    </td>
+  </tr>
+</table>
 
-# bun
-bun run dev
-```
+### 📊 GitHub Stats
 
-## Production
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=furatamasensei&show_icons=true&theme=transparent&hide_border=true&title_color=A5B0B6&icon_color=A5B0B6&text_color=9f9f9f" alt="stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=furatamasensei&layout=compact&theme=transparent&hide_border=true&title_color=A5B0B6&text_color=9f9f9f" alt="top languages" />
+</p>
 
-Build the application for production:
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=furatamasensei&theme=react-dark&bg_color=00000000&color=A5B0B6&line=71717a&point=ffffff&hide_border=true&area=true" alt="activity graph" />
+</p>
 
-```bash
-# npm
-npm run build
+---
 
-# pnpm
-pnpm run build
+<div align="center">
 
-# yarn
-yarn build
+### 📄 Not enough?
 
-# bun
-bun run build
-```
+<a href="assets/DKP_RESUME.pdf"><img src="https://img.shields.io/badge/Grab_my_Resume-18181b?style=for-the-badge&logo=readme&logoColor=white" alt="Grab my Resume" /></a>
 
-Locally preview production build:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3f3f46,100:18181b&height=100&section=footer" alt="" />
 
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm run preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+</div>
