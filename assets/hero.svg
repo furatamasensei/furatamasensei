@@ -1,24 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Donny Pratama. Design. Plan. Develop.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380" role="img" aria-label="Donny Pratama. Senior Software Engineer. Design. Plan. Develop.">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0071e3"/>
-      <stop offset="0.5" stop-color="#a259ff"/>
-      <stop offset="1" stop-color="#ff375f"/>
-    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" x="0" y="10">
+      <path class="gl" d="M40 0H0V40" fill="none" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="m"><rect width="880" height="380" fill="url(#fade)"/></mask>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0070f3" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0070f3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7928ca" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#7928ca" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <style>
-    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; text-anchor: middle; }
-    .eyebrow { font-size: 17px; font-weight: 600; fill: #6e6e73; letter-spacing: .2px; }
-    .name { font-size: 76px; font-weight: 700; fill: #1d1d1f; letter-spacing: -2.5px; }
-    .tag { font-size: 40px; font-weight: 700; fill: url(#g); letter-spacing: -1px; }
-    .sub { font-size: 19px; font-weight: 400; fill: #6e6e73; }
+    .sans { font-family: Geist, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .gl { stroke: #ebebeb; }
+    .frame { stroke: #e5e5e5; fill: none; }
+    .plus { stroke: #a3a3a3; stroke-width: 1.2; }
+    .fg { fill: #0a0a0a; }
+    .muted { fill: #666666; }
     @media (prefers-color-scheme: dark) {
-      .name { fill: #f5f5f7; }
-      .eyebrow, .sub { fill: #a1a1a6; }
+      .gl { stroke: #1f1f1f; }
+      .frame { stroke: #2e2e2e; }
+      .plus { stroke: #5c5c5c; }
+      .fg { fill: #ededed; }
+      .muted { fill: #a1a1a1; }
     }
   </style>
-  <text class="eyebrow" x="440" y="58">Senior Software Engineer</text>
-  <text class="name" x="440" y="140">Donny Pratama.</text>
-  <text class="tag" x="440" y="200">Design. Plan. Develop.</text>
-  <text class="sub" x="440" y="252">Crafting flawless websites, driving brands to success.</text>
+
+  <rect width="880" height="380" fill="url(#grid)" mask="url(#m)"/>
+  <ellipse cx="330" cy="170" rx="260" ry="140" fill="url(#glowA)"/>
+  <ellipse cx="560" cy="200" rx="260" ry="140" fill="url(#glowB)"/>
+
+  <rect class="frame" x="80" y="50" width="720" height="280"/>
+  <g class="plus">
+    <path d="M72 50h16M80 42v16"/>
+    <path d="M792 50h16M800 42v16"/>
+    <path d="M72 330h16M80 322v16"/>
+    <path d="M792 330h16M800 322v16"/>
+  </g>
+
+  <text class="mono muted" x="440" y="112" text-anchor="middle" font-size="13" letter-spacing="2.5">SENIOR SOFTWARE ENGINEER</text>
+  <text class="sans fg" x="440" y="190" text-anchor="middle" font-size="74" font-weight="700" letter-spacing="-3.5">Donny Pratama</text>
+  <text class="sans muted" x="440" y="238" text-anchor="middle" font-size="21">Design. Plan. Develop. Crafting flawless websites,</text>
+  <text class="sans muted" x="440" y="266" text-anchor="middle" font-size="21">driving brands to success.</text>
+  <text class="mono muted" x="440" y="306" text-anchor="middle" font-size="12" letter-spacing="1">NGANJUK, INDONESIA  ·  8+ YEARS  ·  FINTECH · WEB3 · WEB</text>
 </svg>

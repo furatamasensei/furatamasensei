@@ -1,38 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="436" viewBox="0 0 880 436" role="img" aria-label="Capabilities: Web Development, Cyber Security, Blockchain Development, Smart Contracts">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-label="Capabilities: Web Development, Cyber Security, Blockchain Development, Smart Contracts">
   <style>
-    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
-    .tile { fill: #f5f5f7; }
-    .icon { font-size: 30px; }
-    .title { font-size: 26px; font-weight: 700; fill: #1d1d1f; letter-spacing: -.5px; }
-    .desc { font-size: 16px; fill: #6e6e73; }
+    .sans { font-family: Geist, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .line { stroke: #e5e5e5; fill: none; }
+    .plus { stroke: #a3a3a3; stroke-width: 1.2; }
+    .fg { fill: #0a0a0a; }
+    .muted { fill: #666666; }
     @media (prefers-color-scheme: dark) {
-      .tile { fill: #1c1c1e; }
-      .title { fill: #f5f5f7; }
-      .desc { fill: #a1a1a6; }
+      .line { stroke: #2e2e2e; }
+      .plus { stroke: #5c5c5c; }
+      .fg { fill: #ededed; }
+      .muted { fill: #a1a1a1; }
     }
   </style>
 
-  <rect class="tile" x="0" y="0" width="432" height="210" rx="28"/>
-  <text class="icon" x="36" y="64">🌐</text>
-  <text class="title" x="36" y="116">Web Development</text>
-  <text class="desc" x="36" y="150">Fast, responsive and scalable web apps,</text>
-  <text class="desc" x="36" y="174">built with Nuxt and Vue.</text>
+  <rect class="line" x="8.5" y="8.5" width="863" height="383"/>
+  <path class="line" d="M440 8.5V391.5M8.5 200H871.5"/>
+  <g class="plus">
+    <path d="M0.5 8.5h16M8.5 0.5v16"/>
+    <path d="M863.5 8.5h16M871.5 0.5v16"/>
+    <path d="M0.5 391.5h16M8.5 383.5v16"/>
+    <path d="M863.5 391.5h16M871.5 383.5v16"/>
+    <path d="M432 200h16M440 192v16"/>
+  </g>
 
-  <rect class="tile" x="448" y="0" width="432" height="210" rx="28"/>
-  <text class="icon" x="484" y="64">🛡️</text>
-  <text class="title" x="484" y="116">Cyber Security</text>
-  <text class="desc" x="484" y="150">Applications kept secure and protected</text>
-  <text class="desc" x="484" y="174">from potential threats.</text>
+  <text class="mono muted" x="44" y="58" font-size="12" letter-spacing="1.5">01 / WEB</text>
+  <text class="sans fg" x="44" y="108" font-size="24" font-weight="600" letter-spacing="-.6">Web Development</text>
+  <text class="sans muted" x="44" y="140" font-size="15.5">Fast, responsive and scalable web apps,</text>
+  <text class="sans muted" x="44" y="163" font-size="15.5">built with Nuxt and Vue.</text>
 
-  <rect class="tile" x="0" y="226" width="432" height="210" rx="28"/>
-  <text class="icon" x="36" y="290">⛓️</text>
-  <text class="title" x="36" y="342">Blockchain Development</text>
-  <text class="desc" x="36" y="376">Secure, decentralized applications with</text>
-  <text class="desc" x="36" y="400">Rust, Move and Solidity.</text>
+  <text class="mono muted" x="476" y="58" font-size="12" letter-spacing="1.5">02 / SECURITY</text>
+  <text class="sans fg" x="476" y="108" font-size="24" font-weight="600" letter-spacing="-.6">Cyber Security</text>
+  <text class="sans muted" x="476" y="140" font-size="15.5">Applications kept secure and protected</text>
+  <text class="sans muted" x="476" y="163" font-size="15.5">from potential threats.</text>
 
-  <rect class="tile" x="448" y="226" width="432" height="210" rx="28"/>
-  <text class="icon" x="484" y="290">📜</text>
-  <text class="title" x="484" y="342">Smart Contracts</text>
-  <text class="desc" x="484" y="376">Ethereum, Solana, Sui.</text>
-  <text class="desc" x="484" y="400">You name it.</text>
+  <text class="mono muted" x="44" y="250" font-size="12" letter-spacing="1.5">03 / BLOCKCHAIN</text>
+  <text class="sans fg" x="44" y="300" font-size="24" font-weight="600" letter-spacing="-.6">Blockchain Development</text>
+  <text class="sans muted" x="44" y="332" font-size="15.5">Secure, decentralized applications with</text>
+  <text class="sans muted" x="44" y="355" font-size="15.5">Rust, Move and Solidity.</text>
+
+  <text class="mono muted" x="476" y="250" font-size="12" letter-spacing="1.5">04 / CONTRACTS</text>
+  <text class="sans fg" x="476" y="300" font-size="24" font-weight="600" letter-spacing="-.6">Smart Contracts</text>
+  <text class="sans muted" x="476" y="332" font-size="15.5">Ethereum, Solana, Sui.</text>
+  <text class="sans muted" x="476" y="355" font-size="15.5">You name it.</text>
 </svg>
