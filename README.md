@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-v2.svg" width="100%" alt="Donny Pratama. Senior Software Engineer. Design. Plan. Develop." />
+  <img src="assets/hero-v2.svg" width="100%" alt="Senior Software Engineer. Design. Plan. Develop." />
 </p>
 
 <p align="center">

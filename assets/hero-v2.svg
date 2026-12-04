@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380" role="img" aria-label="Donny Pratama. Senior Software Engineer. Design. Plan. Develop.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380" role="img" aria-label="Senior Software Engineer. Design. Plan. Develop.">
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" x="0" y="10">
       <path class="gl" d="M40 0H0V40" fill="none" stroke-width="1"/>
@@ -47,8 +47,7 @@
   </g>
 
   <text class="mono muted" x="440" y="112" text-anchor="middle" font-size="13" letter-spacing="2.5">SENIOR SOFTWARE ENGINEER</text>
-  <text class="sans fg" x="440" y="190" text-anchor="middle" font-size="74" font-weight="700" letter-spacing="-3.5">Donny Pratama</text>
-  <text class="sans muted" x="440" y="238" text-anchor="middle" font-size="21">Design. Plan. Develop. Crafting flawless websites,</text>
-  <text class="sans muted" x="440" y="266" text-anchor="middle" font-size="21">driving brands to success.</text>
+  <text class="sans fg" x="440" y="196" text-anchor="middle" font-size="60" font-weight="700" letter-spacing="-2.6">Design. Plan. Develop.</text>
+  <text class="sans muted" x="440" y="248" text-anchor="middle" font-size="21">Crafting flawless websites, driving brands to success.</text>
   <text class="mono muted" x="440" y="306" text-anchor="middle" font-size="12" letter-spacing="1">NGANJUK, INDONESIA  ·  8+ YEARS  ·  FINTECH · WEB3 · WEB</text>
 </svg>
