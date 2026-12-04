@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Donny Pratama. Senior Software Engineer. Design. Plan. Develop." />
+  <img src="assets/hero-v2.svg" width="100%" alt="Donny Pratama. Senior Software Engineer. Design. Plan. Develop." />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 <sub>Discover how I bring your vision to life.</sub>
 
 <p align="center">
-  <img src="assets/capabilities.svg" width="100%" alt="Web Development, Cyber Security, Blockchain Development, Smart Contracts" />
+  <img src="assets/capabilities-v2.svg" width="100%" alt="Web Development, Cyber Security, Blockchain Development, Smart Contracts" />
 </p>
 
 <br/>
