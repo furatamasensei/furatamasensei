@@ -57,12 +57,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=furatamasensei&show_icons=true&theme=transparent&hide_border=true&title_color=A5B0B6&icon_color=A5B0B6&text_color=9f9f9f" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=furatamasensei&layout=compact&theme=transparent&hide_border=true&title_color=A5B0B6&text_color=9f9f9f" alt="top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=furatamasensei&theme=github_dark" alt="profile details" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=furatamasensei&theme=react-dark&bg_color=00000000&color=A5B0B6&line=71717a&point=ffffff&hide_border=true&area=true" alt="activity graph" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=furatamasensei&theme=github_dark" alt="stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=furatamasensei&theme=github_dark" alt="top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=furatamasensei&theme=github-dark-blue&hide_border=true" alt="streak" />
 </p>
 
 ---
