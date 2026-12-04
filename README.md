@@ -1,82 +1,66 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Donny Pratama. Design. Plan. Develop." />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:3f3f46&height=180&section=header&text=Donny%20Pratama&fontColor=ffffff&fontSize=56&animation=fadeIn&fontAlignY=38" alt="Donny Pratama" />
-
-<a href="https://github.com/furatamasensei">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=A5B0B6&center=true&vCenter=true&width=600&lines=Design.+Plan.+Develop.;Crafting+flawless+websites;Web3+%26+smart+contracts;Driving+brands+to+success" alt="Design. Plan. Develop." />
-</a>
+<p align="center">
+  <a href="assets/DKP_RESUME.pdf">Résumé</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/furatamasensei">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/furatamasensei?tab=repositories">Repositories</a>
+</p>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=furatamasensei&style=flat-square&color=3f3f46&label=profile+views" alt="profile views" />
-
-</div>
-
----
-
-### ⚡ Capabilities
-
-| | |
-|---|---|
-| 🌐 **Web Development** | Fast, responsive and scalable web apps with Nuxt and Vue. |
-| 🛡️ **Cyber Security** | Apps built secure and protected from potential threats. |
-| ⛓️ **Blockchain Development** | Secure, decentralized apps with Rust, Move and Solidity. |
-| 📜 **Smart Contracts** | Ethereum, Solana, Sui, you name it! |
-
-### 🧰 Tech Stack
+<h2 align="center">What I do.</h2>
+<p align="center"><sub>Discover how I bring your vision to life.</sub></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,nodejs,rust,solidity,flutter,dart,cloudflare,vercel,git,linux&perline=7" alt="tech stack" />
+  <img src="assets/capabilities.svg" width="100%" alt="Web Development, Cyber Security, Blockchain Development, Smart Contracts" />
 </p>
 
-### 🚀 Recent Works
+<br/>
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://kasway.xyz"><img src="assets/kasway.jpg" alt="Kasway" /></a>
-      <br/><b>Kasway Decentralized POS</b><br/><sub>Web3 · Full Stack</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://altuzs.id"><img src="assets/altuzs.jpg" alt="Altuzs" /></a>
-      <br/><b>Altuzs Property Investment</b><br/><sub>Web2 · Landing · Admin</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://qazwa.id"><img src="assets/qazwa.jpg" alt="Qazwa" /></a>
-      <br/><b>Qazwa P2P Lending Syariah</b><br/><sub>Web2 · Landing · Admin</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://notalink.id"><img src="assets/notalink.jpg" alt="Notalink" /></a>
-      <br/><b>Notalink</b><br/><sub>Web2 · Landing</sub>
-    </td>
-  </tr>
-</table>
-
-### 📊 GitHub Stats
+<h2 align="center">Recent work.</h2>
+<p align="center"><sub>A closer look at the projects that showcase my skills.</sub></p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=furatamasensei&theme=github_dark" alt="profile details" />
+  <a href="https://kasway.xyz"><img src="assets/kasway.jpg" width="49%" alt="Kasway — Decentralized POS" /></a>
+  <a href="https://altuzs.id"><img src="assets/altuzs.jpg" width="49%" alt="Altuzs — Property Investment" /></a>
+</p>
+<p align="center">
+  <a href="https://kasway.xyz"><b>Kasway</b></a> · Decentralized POS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://altuzs.id"><b>Altuzs</b></a> · Property Investment
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=furatamasensei&theme=github_dark" alt="stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=furatamasensei&theme=github_dark" alt="top languages" />
+  <a href="https://qazwa.id"><img src="assets/qazwa.jpg" width="49%" alt="Qazwa — P2P Lending Syariah" /></a>
+  <a href="https://notalink.id"><img src="assets/notalink.jpg" width="49%" alt="Notalink" /></a>
+</p>
+<p align="center">
+  <a href="https://qazwa.id"><b>Qazwa</b></a> · P2P Lending Syariah&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://notalink.id"><b>Notalink</b></a> · Legal Services
+</p>
+
+<br/>
+
+<h2 align="center">Built with.</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,tailwind,nodejs,rust,solidity,flutter,dart,cloudflare,vercel,git&perline=12" alt="Vue, Nuxt, TypeScript, Tailwind, Node.js, Rust, Solidity, Flutter, Dart, Cloudflare, Vercel, Git" />
+</p>
+
+<br/>
+
+<h2 align="center">By the numbers.</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=furatamasensei&theme=github_dark" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=furatamasensei&theme=default" alt="GitHub contributions" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=furatamasensei&theme=github-dark-blue&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=furatamasensei&hide_border=true&background=00000000&ring=0071E3&fire=0071E3&currStreakNum=8E8E93&sideNums=8E8E93&currStreakLabel=0071E3&sideLabels=8E8E93&dates=8E8E93&stroke=8E8E9333&disable_animations=true" alt="Contribution streak" />
 </p>
 
----
+<br/>
 
-<div align="center">
-
-### 📄 Not enough?
-
-<a href="assets/DKP_RESUME.pdf"><img src="https://img.shields.io/badge/Grab_my_Resume-18181b?style=for-the-badge&logo=readme&logoColor=white" alt="Grab my Resume" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3f3f46,100:18181b&height=100&section=footer" alt="" />
-
-</div>
+<p align="center">
+  <a href="assets/DKP_RESUME.pdf"><img src="assets/resume-button.svg" height="44" alt="Download Résumé" /></a>
+</p>

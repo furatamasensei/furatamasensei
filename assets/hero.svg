@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Donny Pratama. Design. Plan. Develop.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0071e3"/>
+      <stop offset="0.5" stop-color="#a259ff"/>
+      <stop offset="1" stop-color="#ff375f"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .eyebrow { font-size: 17px; font-weight: 600; fill: #6e6e73; letter-spacing: .2px; }
+    .name { font-size: 76px; font-weight: 700; fill: #1d1d1f; letter-spacing: -2.5px; }
+    .tag { font-size: 40px; font-weight: 700; fill: url(#g); letter-spacing: -1px; }
+    .sub { font-size: 19px; font-weight: 400; fill: #6e6e73; }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f5f5f7; }
+      .eyebrow, .sub { fill: #a1a1a6; }
+    }
+  </style>
+  <text class="eyebrow" x="440" y="58">Senior Software Engineer</text>
+  <text class="name" x="440" y="140">Donny Pratama.</text>
+  <text class="tag" x="440" y="200">Design. Plan. Develop.</text>
+  <text class="sub" x="440" y="252">Crafting flawless websites, driving brands to success.</text>
+</svg>

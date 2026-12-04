@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="436" viewBox="0 0 880 436" role="img" aria-label="Capabilities: Web Development, Cyber Security, Blockchain Development, Smart Contracts">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .tile { fill: #f5f5f7; }
+    .icon { font-size: 30px; }
+    .title { font-size: 26px; font-weight: 700; fill: #1d1d1f; letter-spacing: -.5px; }
+    .desc { font-size: 16px; fill: #6e6e73; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #1c1c1e; }
+      .title { fill: #f5f5f7; }
+      .desc { fill: #a1a1a6; }
+    }
+  </style>
+
+  <rect class="tile" x="0" y="0" width="432" height="210" rx="28"/>
+  <text class="icon" x="36" y="64">🌐</text>
+  <text class="title" x="36" y="116">Web Development</text>
+  <text class="desc" x="36" y="150">Fast, responsive and scalable web apps,</text>
+  <text class="desc" x="36" y="174">built with Nuxt and Vue.</text>
+
+  <rect class="tile" x="448" y="0" width="432" height="210" rx="28"/>
+  <text class="icon" x="484" y="64">🛡️</text>
+  <text class="title" x="484" y="116">Cyber Security</text>
+  <text class="desc" x="484" y="150">Applications kept secure and protected</text>
+  <text class="desc" x="484" y="174">from potential threats.</text>
+
+  <rect class="tile" x="0" y="226" width="432" height="210" rx="28"/>
+  <text class="icon" x="36" y="290">⛓️</text>
+  <text class="title" x="36" y="342">Blockchain Development</text>
+  <text class="desc" x="36" y="376">Secure, decentralized applications with</text>
+  <text class="desc" x="36" y="400">Rust, Move and Solidity.</text>
+
+  <rect class="tile" x="448" y="226" width="432" height="210" rx="28"/>
+  <text class="icon" x="484" y="290">📜</text>
+  <text class="title" x="484" y="342">Smart Contracts</text>
+  <text class="desc" x="484" y="376">Ethereum, Solana, Sui.</text>
+  <text class="desc" x="484" y="400">You name it.</text>
+</svg>
